@@ -1,1 +1,4 @@
-console.log("Bonjour !!!");
+function saluer() {
+    console.log("Bonjour !!!");
+}
+saluer();
